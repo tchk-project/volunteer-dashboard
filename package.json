@@ -8,7 +8,8 @@
     "build": "vite build && node scripts/prepare-sites-build.mjs",
     "preview": "vite preview",
     "test:sites": "node --test tests/sites-worker.test.mjs",
-    "build:card": "npm run build && node scripts/standalone.mjs"
+    "build:card": "npm run build && node scripts/standalone.mjs",
+    "build:pages": "npm run build:card && node scripts/prepare-pages.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "5.0.4",
